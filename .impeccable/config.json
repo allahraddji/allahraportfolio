@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/styles.css"
+        ],
+        "createdAt": "2026-12-02T14:59:57.776Z",
+        "reason": "Hero h1 highlight matches the user's supplied reference screenshot, which uses an olive-to-lime gradient on the emphasised headline phrase"
+      }
+    ]
+  }
+}
